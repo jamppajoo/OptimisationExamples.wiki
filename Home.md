@@ -1,0 +1,1 @@
+Quickly made shooter game to demostrate basic optimisation patterns to Oulu game LAB students
